@@ -2,7 +2,7 @@ h1{
     color: blue;
 }
 body{
-    background-color: lightblue;
+    background-color: pink;
 }
 .card{
     border-style:  solid ;
@@ -32,6 +32,6 @@ body{
 }
 .card button:hover{
     cursor: pointer;
-    background-color: blue;
+    background-color: yellow;
    
 }
